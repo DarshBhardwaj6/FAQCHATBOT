@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+html, body, [class*="css"] {
+    font-family: "Poppins", sans-serif;
+}
+
+/* Main Background */
+.stApp{
+    background:#121212;
+    color:white;
+}
+
+/* Main Content */
+.main .block-container{
+    background:#1e1e1e;
+    color:white;
+    border-radius:15px;
+    padding:2rem;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"]{
+    background:#181818;
+    color:white;
+}
+
+/* Hero */
+.hero{
+    background:linear-gradient(135deg,#6C63FF,#4F46E5);
+    color:white;
+    padding:30px;
+    border-radius:18px;
+    text-align:center;
+    margin-bottom:25px;
+}
+
+/* Buttons */
+.stButton>button{
+    background:#4F46E5;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+.stButton>button:hover{
+    background:#6C63FF;
+}
+
+/* Chat */
+[data-testid="stChatMessage"]{
+    background:#2a2a2a;
+    color:white;
+    border-radius:15px;
+    padding:12px;
+}
+
+/* Input */
+.stChatInput input{
+    background:#2a2a2a !important;
+    color:white !important;
+}
+
+/* Text */
+h1,h2,h3,h4,h5,h6,p,label,span,div{
+    color:white !important;
+}
+
+/* Selectbox */
+.stSelectbox div{
+    color:white !important;
+}
+
+/* Progress */
+.stProgress>div>div{
+    background:#6C63FF;
+}
