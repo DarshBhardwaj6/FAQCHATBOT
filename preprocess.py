@@ -1,7 +1,14 @@
 import re
+import nltk
+
+nltk.download("stopwords")
+nltk.download("wordnet")
+nltk.download("omw-1.4")
+nltk.download("punkt")
+nltk.download("punkt_tab")
+
 from nltk.corpus import stopwords
 from nltk.stem import WordNetLemmatizer
-
 lemmatizer = WordNetLemmatizer()
 stop_words = set(stopwords.words("english"))
 
